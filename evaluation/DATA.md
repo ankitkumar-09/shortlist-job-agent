@@ -1,10 +1,10 @@
 # Frozen retrieval benchmark
 
-The snapshot contains 47 English-language job postings from 12 employers, retrieved on November 29, 2026. It covers software engineering, infrastructure, AI research, analytics, product, design, finance and technical support. The corpus includes student and experienced roles. Each entry retains its board token, posting ID, advertised location, title and employer posting URL. The description is an assistant-written factual summary of that particular posting. The location field preserves the employer's wording, including cases where a board provides only a work arrangement. A posting may have closed since collection. [Greenhouse Job Board API](https://docs.greenhouse.io/job-board.html#retrieve-a-job)
+The snapshot contains 47 English-language job postings from 12 employers, retrieved on November 29, 2026. It covers software engineering, infrastructure, AI research, analytics, product, design, finance and technical support. The corpus includes student and experienced roles. Each entry retains its board token, posting ID, advertised location, title and employer posting URL. Each description summarizes the original posting. The location field preserves the employer's wording, including cases where a board provides only a work arrangement. A posting may have closed since collection. [Greenhouse Job Board API](https://docs.greenhouse.io/job-board.html#retrieve-a-job)
 
 ## Where the labels come from
 
-The assistant browsed employer boards, selected roles with related responsibilities, read their individual job descriptions, wrote 30 candidate-style queries, and assigned relevance grades before running any retrieval method. The queries and judgments are assistant-curated. They have no candidate click, application, recruiter or hiring-outcome data behind them.
+The benchmark pairs 30 synthetic searches with relevance grades based on the job descriptions. The grades were fixed before running the rankers. They have no independent validation from job seekers or recruiters.
 
 Each row in `queries.json` has a query ID, a text query and a mapping from document ID to grade. Identifiers such as `mongodb:8258279` distinguish postings across boards. Grades cover the entire frozen pool by the following convention.
 

@@ -1,6 +1,6 @@
 # shortlist-job-agent
 
-A local job-search agent for following up on real openings. Describe a role, refine your location or work preferences, and ask about a particular match. Each result links to the employer and quotes its posting. On this Mac, the language model, embeddings, database, logs and app code all live inside this folder.
+A local job-search agent for following up on real openings. Describe a role, refine your location or work preferences, and ask about a particular match. Each result links to the employer and quotes its posting. The language model and database run locally.
 
 ## Open the app
 
@@ -10,7 +10,7 @@ Double-click **Shortlist.command** or run the command below from the project dir
 ./Shortlist.command
 ```
 
-The Desktop copy already contains the installed runtime. To restore from a source-only copy on Apple Silicon macOS with Python 3.13 and curl, run `bash scripts/setup.sh` and then launch. The first setup downloads about 2 GB of model weights. It installs PostgreSQL 17, pgvector, and llama.cpp into the project directory. No cloud LLM key is required.
+Setup requires Apple Silicon macOS, Python 3.13 and curl. The launcher runs `scripts/setup.sh` on first use. The first setup downloads about 2 GB of model weights. It installs PostgreSQL 17, pgvector, and llama.cpp into the project directory. No cloud LLM key is required.
 
 Watch the [recorded walkthrough](demo/shortlist.mp4) to see a live search, follow-up, cited job detail and saved session.
 
@@ -31,7 +31,7 @@ The browser remembers the session after a reload. Select a job title for the ful
 
 ## Measured retrieval quality
 
-The frozen benchmark uses 47 postings from 12 employers and 30 assistant-curated searches. It runs each method against the same PostgreSQL temporary table. The live index and its full descriptions are separate. Details and limitations are in [the dataset notes](evaluation/DATA.md).
+The frozen benchmark uses 47 postings from 12 employers and 30 synthetic search queries. It runs each method against the same PostgreSQL temporary table. The live index and its full descriptions are separate. Details and limitations are in [the dataset notes](evaluation/DATA.md).
 
 | Retrieval method | Precision@5 | nDCG@5 |
 | --- | ---: | ---: |
@@ -70,6 +70,6 @@ The tests create uniquely named temporary databases on the configured PostgreSQL
 
 ### External services
 
-The bundled launcher targets this Apple Silicon Mac. To use your own services, install the Python requirements in a Python 3.13 environment and run `python scripts/download_models.py` to populate the local model directory. Set `DATABASE_URL` to a PostgreSQL database with pgvector 0.8+ available, and `PLANNER_URL` to a compatible chat completions base ending in `/v1`. `PLANNER_MODEL` selects the model alias. Run `python -m uvicorn app.main:app --host 127.0.0.1 --port 8765`. The planner must support JSON-schema-constrained output. Set `AUTO_SYNC=0` to disable background ingestion.
+The bundled launcher targets Apple Silicon macOS. To use your own services, install the Python requirements in a Python 3.13 environment and run `python scripts/download_models.py` to populate the local model directory. Set `DATABASE_URL` to a PostgreSQL database with pgvector 0.8+ available, and `PLANNER_URL` to a compatible chat completions base ending in `/v1`. `PLANNER_MODEL` selects the model alias. Run `python -m uvicorn app.main:app --host 127.0.0.1 --port 8765`. The planner must support JSON-schema-constrained output. Set `AUTO_SYNC=0` to disable background ingestion.
 
 The included configuration serves one local workstation. The launcher's services bind to loopback or a private Unix socket. No application or message is sent to employers.
