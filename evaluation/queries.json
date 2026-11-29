@@ -1,0 +1,255 @@
+[
+  {
+    "id": "q01",
+    "query": "I build Python agents and want to work on tool-using workflows for developers.",
+    "relevance": {
+      "gitlab:8704363002": 2,
+      "asana:8338202": 1,
+      "twilio:8258587": 1,
+      "figma:6207801004": 1
+    }
+  },
+  {
+    "id": "q02",
+    "query": "Where could I work on search engine internals and approximate nearest-neighbor retrieval?",
+    "relevance": {
+      "elastic:8407510": 2,
+      "elastic:8169102": 1,
+      "elastic:7447236": 1
+    }
+  },
+  {
+    "id": "q03",
+    "query": "I'm in India and like helping enterprise customers improve the results of their search box.",
+    "relevance": {
+      "elastic:7447236": 2
+    }
+  },
+  {
+    "id": "q04",
+    "query": "I study operations research. Which teams optimize last-mile delivery routes or decide which orders to combine?",
+    "relevance": {
+      "instacart:7793089": 2,
+      "instacart:8240307": 1
+    }
+  },
+  {
+    "id": "q05",
+    "query": "I want a student placement designing user interfaces. My portfolio is stronger than my coding experience.",
+    "relevance": {
+      "figma:6180005004": 2,
+      "duolingo:8933791002": 2,
+      "stripe:8332683": 2,
+      "cloudflare:8274790": 1
+    }
+  },
+  {
+    "id": "q06",
+    "query": "An internship where I can take a model from experiment to a feature that people use.",
+    "relevance": {
+      "datadog:8181440": 2,
+      "duolingo:8928712002": 2,
+      "figma:6207801004": 2,
+      "stripe:8333074": 2,
+      "duolingo:8888848002": 1
+    }
+  },
+  {
+    "id": "q07",
+    "query": "I want to make large language model graders agree better with ratings from real people.",
+    "relevance": {
+      "figma:6242701004": 2,
+      "figma:6207801004": 1
+    }
+  },
+  {
+    "id": "q08",
+    "query": "I enjoy distributed storage bugs: concurrent writes, lost transactions and recovery after failure.",
+    "relevance": {
+      "cloudflare:8269100": 2,
+      "elastic:8169102": 1
+    }
+  },
+  {
+    "id": "q09",
+    "query": "As an SRE, I want to keep multi-tenant Kubernetes workloads available.",
+    "relevance": {
+      "mongodb:8366599": 2,
+      "asana:7964317": 2,
+      "grafanalabs:6229350004": 1,
+      "twilio:8108771": 1
+    }
+  },
+  {
+    "id": "q10",
+    "query": "Roles where I can work on converting raw events into trustworthy tables for analysts.",
+    "relevance": {
+      "figma:6178851004": 2,
+      "asana:8282814": 2,
+      "twilio:8393933": 2,
+      "stripe:8194287": 1
+    }
+  },
+  {
+    "id": "q11",
+    "query": "I want to do financial planning: budgets, headcount forecasts and quarterly performance.",
+    "relevance": {
+      "mongodb:8346144": 2,
+      "duolingo:8960882002": 2
+    }
+  },
+  {
+    "id": "q12",
+    "query": "Which internships in Dublin would let me write production software for six months?",
+    "relevance": {
+      "mongodb:8258279": 2
+    }
+  },
+  {
+    "id": "q13",
+    "query": "I'm looking for a remote role I could do from India involving personalization or AI memory.",
+    "relevance": {
+      "twilio:8258587": 2
+    }
+  },
+  {
+    "id": "q14",
+    "query": "Help me find work on how learners pronounce words or how software recognizes their speech.",
+    "relevance": {
+      "duolingo:8932683002": 2,
+      "duolingo:8928712002": 1
+    }
+  },
+  {
+    "id": "q15",
+    "query": "I like experimenting on how people use software and estimating the causal effect of a feature.",
+    "relevance": {
+      "asana:6352958": 2,
+      "duolingo:8888848002": 2,
+      "stripe:8194287": 1,
+      "figma:6242701004": 1
+    }
+  },
+  {
+    "id": "q16",
+    "query": "I want a product management role interviewing customers and deciding what telemetry to expose.",
+    "relevance": {
+      "cloudflare:8370842": 2,
+      "cloudflare:8274790": 1
+    }
+  },
+  {
+    "id": "q17",
+    "query": "I develop native libraries used by other iOS or Android developers. Where could I apply?",
+    "relevance": {
+      "cloudflare:8248635": 2
+    }
+  },
+  {
+    "id": "q18",
+    "query": "I'm studying computer graphics. I'm interested in a PhD internship on GPU rendering and vector shapes.",
+    "relevance": {
+      "figma:6219995004": 2
+    }
+  },
+  {
+    "id": "q19",
+    "query": "Show me engineering work on blocking fraudulent card payments in real time.",
+    "relevance": {
+      "stripe:8243617": 2,
+      "stripe:8301379": 2,
+      "stripe:8333074": 1
+    }
+  },
+  {
+    "id": "q20",
+    "query": "I want to design reusable components and accessible visual patterns that other designers use.",
+    "relevance": {
+      "stripe:7983076": 2,
+      "figma:6180005004": 1,
+      "stripe:8332683": 1
+    }
+  },
+  {
+    "id": "q21",
+    "query": "Looking for roles improving CI pipeline configuration and how developers reuse build components.",
+    "relevance": {
+      "gitlab:8773028002": 2,
+      "gitlab:8704363002": 1
+    }
+  },
+  {
+    "id": "q22",
+    "query": "A student placement helping coworkers fix their laptops and enroll devices.",
+    "relevance": {
+      "datadog:8129799": 2
+    }
+  },
+  {
+    "id": "q23",
+    "query": "I manage developer products. Where could I own an API roadmap for agent integrations?",
+    "relevance": {
+      "asana:8338202": 2,
+      "cloudflare:8370842": 1
+    }
+  },
+  {
+    "id": "q24",
+    "query": "I want to optimize analytics queries in a low-level Java database engine.",
+    "relevance": {
+      "elastic:8169102": 2,
+      "cloudflare:8269100": 1,
+      "elastic:8407510": 1
+    }
+  },
+  {
+    "id": "q25",
+    "query": "I enjoy following one request across services and building distributed tracing tools.",
+    "relevance": {
+      "grafanalabs:6223410004": 2,
+      "twilio:8108771": 2,
+      "cloudflare:8370842": 1,
+      "grafanalabs:6229350004": 1,
+      "grafanalabs:6250631004": 1
+    }
+  },
+  {
+    "id": "q26",
+    "query": "Can I build backend services in Bengaluru with experience in Rails or Go?",
+    "relevance": {
+      "gitlab:8775507002": 2
+    }
+  },
+  {
+    "id": "q27",
+    "query": "I'd like to be a PM for new advertising experiences at an online retailer.",
+    "relevance": {
+      "instacart:8281407": 2
+    }
+  },
+  {
+    "id": "q28",
+    "query": "Student jobs that involve investigating payments data with SQL and untangling reconciliation issues.",
+    "relevance": {
+      "stripe:8186367": 2,
+      "stripe:8194287": 1,
+      "mongodb:8346144": 1
+    }
+  },
+  {
+    "id": "q29",
+    "query": "I'm interested in building a user-facing dashboard for debugging database performance.",
+    "relevance": {
+      "grafanalabs:6250631004": 2,
+      "cloudflare:8370842": 1,
+      "elastic:7447246": 1
+    }
+  },
+  {
+    "id": "q30",
+    "query": "Show me London student software development placements working on internet infrastructure.",
+    "relevance": {
+      "cloudflare:8245211": 2
+    }
+  }
+]

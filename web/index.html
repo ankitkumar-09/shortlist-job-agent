@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123e36">
+  <meta name="description" content="Search current job openings and refine your shortlist with location, experience, and work preferences.">
+  <title>Shortlist · Job search desk</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#search-input">Skip to search</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="Shortlist home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Shortlist</a>
+      <nav aria-label="Workspace"><a href="#search">Search</a><a href="#matches">Matches</a><button id="history-button" type="button"><span class="clock-icon" aria-hidden="true"></span>History</button></nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <header class="intro">
+      <h1>Job search desk<span aria-hidden="true">.</span></h1>
+      <p>Find openings that fit your skills, location, and working preferences.</p>
+    </header>
+    <div class="workspace">
+      <div class="main-column">
+        <section class="search-card" id="search" aria-labelledby="prompt-label">
+          <form id="search-form">
+            <label id="prompt-label" for="search-input">What are you looking for?</label>
+            <textarea id="search-input" maxlength="1200" rows="3" placeholder="Find backend internships in Bengaluru where I can use Python and SQL." required></textarea>
+            <div class="composer-footer">
+              <span class="key-hint">Use Shift + Enter for a new line</span>
+              <button id="submit-button" class="primary search-button" type="submit" disabled><span class="search-icon" aria-hidden="true"></span><span id="submit-label">Find matches</span></button>
+            </div>
+          </form>
+        </section>
+        <div class="suggestions" id="suggestions">
+          <span>Try a search</span>
+          <button type="button" data-query="Find backend engineering internships in Bengaluru">Backend internships</button>
+          <button type="button" data-query="Find data engineering roles using SQL and Python">Data engineering</button>
+        </div>
+        <div id="notice" class="notice" role="alert" hidden></div>
+
+        <section class="matches" id="matches" aria-labelledby="matches-title" aria-busy="true">
+          <div class="section-head"><h2 id="matches-title">Your matches</h2><span class="result-count" id="result-count"></span></div>
+          <div role="status" aria-live="polite" id="search-status" class="sr-only"></div>
+          <p id="answer" class="answer" hidden></p>
+          <div id="results"><div class="empty"><span class="sheet-icon" aria-hidden="true"></span><p>Opening your workspace…</p></div></div>
+        </section>
+      </div>
+
+      <aside class="sidebar" aria-label="Search context">
+        <section class="side-card criteria" aria-labelledby="criteria-title">
+          <div class="side-heading"><span class="filter-icon" aria-hidden="true"><i></i><i></i><i></i></span><h2 id="criteria-title">Search preferences</h2></div>
+          <dl id="preferences"></dl>
+          <p class="muted" id="preference-empty">Your preferences will appear here as you search.</p>
+          <button id="reset-button" class="text-button" type="button" hidden>Clear search</button>
+        </section>
+        <section class="side-card index-card" aria-labelledby="index-title">
+          <div class="side-heading"><span class="index-icon" aria-hidden="true"></span><h2 id="index-title">Jobs index</h2></div>
+          <div class="index-numbers">
+            <div><strong id="openings">—</strong><span>Active openings</span></div>
+            <div><strong id="boards">—</strong><span>Company boards</span></div>
+          </div>
+          <div class="index-footer" id="index-footer" role="status">Checking index…</div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <dialog id="panel" aria-labelledby="panel-title">
+    <header class="dialog-head"><h2 id="panel-title"></h2><button id="close-panel" type="button" aria-label="Close dialog" class="close-button">×</button></header>
+    <div id="panel-body" class="dialog-body"></div>
+  </dialog>
+  <noscript><p class="noscript">Enable JavaScript to search the jobs index.</p></noscript>
+</body>
+</html>

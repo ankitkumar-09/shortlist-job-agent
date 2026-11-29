@@ -1,0 +1,1158 @@
+{
+  "postings": 47,
+  "queries": 30,
+  "summary": {
+    "keyword": {
+      "precision_at_5": 0.2733,
+      "ndcg_at_5": 0.6789
+    },
+    "vector": {
+      "precision_at_5": 0.3333,
+      "ndcg_at_5": 0.8233
+    },
+    "hybrid": {
+      "precision_at_5": 0.32,
+      "ndcg_at_5": 0.7921
+    }
+  },
+  "per_query": [
+    {
+      "id": "q01",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.6576630675781056,
+          "ids": [
+            "gitlab:8704363002",
+            "mongodb:8366599",
+            "elastic:8169102",
+            "elastic:8407510",
+            "twilio:8393933"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.7959761332981399,
+          "ids": [
+            "gitlab:8704363002",
+            "asana:8338202",
+            "mongodb:8366599",
+            "gitlab:8773028002",
+            "stripe:8301379"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.7672735788411231,
+          "ids": [
+            "gitlab:8704363002",
+            "mongodb:8366599",
+            "asana:8338202",
+            "twilio:8393933",
+            "stripe:8301379"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q02",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.15273311123869335,
+          "ids": [
+            "cloudflare:8245211",
+            "elastic:8169102",
+            "mongodb:8258279",
+            "figma:6178851004",
+            "mongodb:8366599"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "elastic:8407510",
+            "elastic:7447236",
+            "elastic:8169102",
+            "grafanalabs:6223410004",
+            "twilio:8393933"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.7002755876478819,
+          "ids": [
+            "elastic:8169102",
+            "elastic:8407510",
+            "grafanalabs:6223410004",
+            "mongodb:8366599",
+            "gitlab:8704363002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q03",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "elastic:7447236",
+            "elastic:8407510",
+            "gitlab:8775507002",
+            "grafanalabs:6223410004",
+            "twilio:8258587"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "elastic:7447236",
+            "elastic:8407510",
+            "gitlab:8775507002",
+            "grafanalabs:6223410004",
+            "elastic:8169102"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "elastic:7447236",
+            "elastic:8407510",
+            "gitlab:8775507002",
+            "grafanalabs:6223410004",
+            "asana:6352958"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q04",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "instacart:7793089",
+            "duolingo:8928712002",
+            "duolingo:8932683002",
+            "figma:6242701004",
+            "stripe:8186367"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "instacart:7793089",
+            "elastic:7447236",
+            "asana:8338202",
+            "grafanalabs:6223410004",
+            "gitlab:8773028002"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "instacart:7793089",
+            "grafanalabs:6223410004",
+            "duolingo:8960882002",
+            "cloudflare:8274790",
+            "stripe:8186367"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q05",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.8,
+          "ndcg_at_5": 0.7432691650927198,
+          "ids": [
+            "stripe:7983076",
+            "duolingo:8933791002",
+            "figma:6180005004",
+            "stripe:8332683",
+            "cloudflare:8274790"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.3899130577276477,
+          "ids": [
+            "figma:6219995004",
+            "cloudflare:8245211",
+            "figma:6180005004",
+            "mongodb:8258279",
+            "stripe:8332683"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.9064043257760946,
+          "ids": [
+            "figma:6180005004",
+            "duolingo:8933791002",
+            "stripe:7983076",
+            "stripe:8332683",
+            "figma:6207801004"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q06",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.1858351092455237,
+          "ids": [
+            "mongodb:8258279",
+            "asana:6352958",
+            "duolingo:8928712002",
+            "stripe:8194287",
+            "cloudflare:8274790"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.7175749781746814,
+          "ids": [
+            "datadog:8181440",
+            "figma:6180005004",
+            "figma:6207801004",
+            "duolingo:8928712002",
+            "cloudflare:8274790"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.6061680178534538,
+          "ids": [
+            "datadog:8181440",
+            "duolingo:8928712002",
+            "cloudflare:8274790",
+            "figma:6180005004",
+            "mongodb:8258279"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q07",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.41311732856427996,
+          "ids": [
+            "duolingo:8928712002",
+            "duolingo:8932683002",
+            "figma:6242701004",
+            "asana:6352958",
+            "asana:7964317"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.944847956559586,
+          "ids": [
+            "figma:6242701004",
+            "duolingo:8932683002",
+            "duolingo:8928712002",
+            "figma:6207801004",
+            "cloudflare:8248635"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.639909328045346,
+          "ids": [
+            "duolingo:8928712002",
+            "figma:6242701004",
+            "duolingo:8932683002",
+            "figma:6207801004",
+            "instacart:8240307"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q08",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "cloudflare:8269100",
+            "grafanalabs:6229350004",
+            "grafanalabs:6223410004",
+            "stripe:8186367",
+            "stripe:8243617"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "cloudflare:8269100",
+            "grafanalabs:6229350004",
+            "grafanalabs:6223410004",
+            "asana:7964317",
+            "grafanalabs:6250631004"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "cloudflare:8269100",
+            "grafanalabs:6229350004",
+            "grafanalabs:6223410004",
+            "stripe:8186367",
+            "stripe:8243617"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q09",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.7543255850394589,
+          "ids": [
+            "grafanalabs:6229350004",
+            "mongodb:8366599",
+            "asana:7964317",
+            "instacart:7793089"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.8810783669439536,
+          "ids": [
+            "mongodb:8366599",
+            "grafanalabs:6229350004",
+            "asana:7964317",
+            "gitlab:8773028002",
+            "grafanalabs:6250631004"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.7543255850394589,
+          "ids": [
+            "grafanalabs:6229350004",
+            "mongodb:8366599",
+            "asana:7964317",
+            "instacart:7793089",
+            "gitlab:8773028002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.3663827249074052,
+          "ids": [
+            "stripe:8194287",
+            "asana:6352958",
+            "asana:8282814",
+            "elastic:7447246",
+            "asana:8338202"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.7801703650555569,
+          "ids": [
+            "asana:8282814",
+            "twilio:8393933",
+            "cloudflare:8370842",
+            "stripe:8194287",
+            "asana:6352958"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.5321239748243536,
+          "ids": [
+            "asana:8282814",
+            "stripe:8194287",
+            "asana:6352958",
+            "cloudflare:8370842",
+            "cloudflare:8269100"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q11",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "mongodb:8346144",
+            "duolingo:8960882002",
+            "cloudflare:8269100",
+            "gitlab:8775507002",
+            "grafanalabs:6250631004"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "mongodb:8346144",
+            "duolingo:8960882002",
+            "instacart:7793089",
+            "stripe:8333074",
+            "asana:8282814"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "mongodb:8346144",
+            "duolingo:8960882002",
+            "cloudflare:8269100",
+            "gitlab:8775507002",
+            "grafanalabs:6250631004"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q12",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "mongodb:8258279",
+            "stripe:8332683",
+            "cloudflare:8274790",
+            "duolingo:8933791002",
+            "figma:6219995004"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "mongodb:8258279",
+            "cloudflare:8245211",
+            "stripe:8333074",
+            "figma:6219995004",
+            "duolingo:8928712002"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "mongodb:8258279",
+            "cloudflare:8245211",
+            "figma:6219995004",
+            "cloudflare:8274790",
+            "stripe:8332683"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q13",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "ids": [
+            "duolingo:8928712002",
+            "figma:6207801004",
+            "figma:6242701004",
+            "gitlab:8704363002",
+            "duolingo:8932683002"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.4306765580733931,
+          "ids": [
+            "duolingo:8932683002",
+            "duolingo:8928712002",
+            "grafanalabs:6250631004",
+            "twilio:8258587",
+            "figma:6207801004"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "ids": [
+            "duolingo:8928712002",
+            "duolingo:8932683002",
+            "figma:6207801004",
+            "gitlab:8704363002",
+            "grafanalabs:6250631004"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q14",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "duolingo:8932683002",
+            "cloudflare:8248635",
+            "cloudflare:8269100",
+            "elastic:8169102",
+            "figma:6219995004"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "duolingo:8932683002",
+            "cloudflare:8248635",
+            "instacart:8240307",
+            "figma:6242701004",
+            "gitlab:8704363002"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "duolingo:8932683002",
+            "cloudflare:8248635",
+            "elastic:8169102",
+            "elastic:8407510",
+            "cloudflare:8245211"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q15",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "ids": [
+            "figma:6219995004",
+            "grafanalabs:6229350004",
+            "mongodb:8258279",
+            "asana:7964317",
+            "cloudflare:8245211"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.9260446319296772,
+          "ids": [
+            "asana:6352958",
+            "duolingo:8888848002",
+            "figma:6242701004",
+            "duolingo:8960882002",
+            "datadog:8181440"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.8401851084845681,
+          "ids": [
+            "asana:6352958",
+            "duolingo:8888848002",
+            "cloudflare:8248635",
+            "grafanalabs:6229350004",
+            "elastic:8407510"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q16",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "cloudflare:8370842",
+            "cloudflare:8274790",
+            "asana:8338202",
+            "instacart:8281407",
+            "stripe:8332683"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.9639404333166532,
+          "ids": [
+            "cloudflare:8370842",
+            "asana:6352958",
+            "cloudflare:8274790",
+            "twilio:8258587",
+            "asana:8338202"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "cloudflare:8370842",
+            "cloudflare:8274790",
+            "asana:6352958",
+            "asana:8338202",
+            "instacart:8281407"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q17",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.38685280723454163,
+          "ids": [
+            "datadog:8181440",
+            "elastic:8407510",
+            "elastic:8169102",
+            "figma:6207801004",
+            "cloudflare:8248635"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "cloudflare:8248635",
+            "mongodb:8258279",
+            "duolingo:8933791002",
+            "datadog:8181440",
+            "gitlab:8775507002"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.6309297535714574,
+          "ids": [
+            "datadog:8181440",
+            "cloudflare:8248635",
+            "elastic:8407510",
+            "duolingo:8933791002",
+            "grafanalabs:6229350004"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q18",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "figma:6219995004",
+            "duolingo:8888848002",
+            "figma:6207801004",
+            "duolingo:8928712002",
+            "elastic:8407510"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "figma:6219995004",
+            "stripe:8333074",
+            "figma:6207801004",
+            "datadog:8181440",
+            "duolingo:8928712002"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "figma:6219995004",
+            "figma:6207801004",
+            "duolingo:8928712002",
+            "duolingo:8888848002",
+            "cloudflare:8245211"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q19",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.2781491965442198,
+          "ids": [
+            "mongodb:8366599",
+            "gitlab:8704363002",
+            "stripe:8243617",
+            "cloudflare:8245211",
+            "elastic:8169102"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.9072836011519267,
+          "ids": [
+            "stripe:8243617",
+            "stripe:8301379",
+            "grafanalabs:6250631004",
+            "cloudflare:8370842",
+            "stripe:8332683"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.8344475896326595,
+          "ids": [
+            "stripe:8243617",
+            "grafanalabs:6250631004",
+            "stripe:8301379",
+            "gitlab:8704363002",
+            "elastic:8169102"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q20",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.9832184408687481,
+          "ids": [
+            "stripe:7983076",
+            "figma:6180005004",
+            "duolingo:8933791002",
+            "stripe:8332683",
+            "gitlab:8704363002"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.878961873034099,
+          "ids": [
+            "stripe:7983076",
+            "figma:6180005004",
+            "asana:8338202",
+            "grafanalabs:6250631004",
+            "duolingo:8933791002"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.878961873034099,
+          "ids": [
+            "stripe:7983076",
+            "figma:6180005004",
+            "duolingo:8933791002",
+            "gitlab:8704363002",
+            "asana:8338202"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q21",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.9327783893101107,
+          "ids": [
+            "gitlab:8773028002",
+            "elastic:8407510",
+            "elastic:8169102",
+            "figma:6178851004",
+            "gitlab:8704363002"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "gitlab:8773028002",
+            "grafanalabs:6223410004",
+            "twilio:8393933",
+            "stripe:8186367",
+            "asana:7964317"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "gitlab:8773028002",
+            "asana:8338202",
+            "grafanalabs:6223410004",
+            "elastic:8169102",
+            "cloudflare:8269100"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q22",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "datadog:8129799",
+            "elastic:7447236",
+            "stripe:7983076",
+            "stripe:8333074"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "datadog:8129799",
+            "cloudflare:8245211",
+            "stripe:8186367",
+            "duolingo:8888848002",
+            "mongodb:8258279"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "datadog:8129799",
+            "stripe:8333074",
+            "stripe:7983076",
+            "elastic:7447236",
+            "cloudflare:8245211"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q23",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.9639404333166532,
+          "ids": [
+            "asana:8338202",
+            "cloudflare:8274790",
+            "cloudflare:8370842",
+            "instacart:8281407",
+            "duolingo:8933791002"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.8262346571285599,
+          "ids": [
+            "asana:8338202",
+            "gitlab:8704363002",
+            "stripe:8301379",
+            "mongodb:8366599",
+            "gitlab:8773028002"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.9327783893101107,
+          "ids": [
+            "asana:8338202",
+            "mongodb:8366599",
+            "gitlab:8704363002",
+            "duolingo:8933791002",
+            "cloudflare:8370842"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q24",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.7262287617954056,
+          "ids": [
+            "elastic:8169102",
+            "mongodb:8366599",
+            "asana:8282814",
+            "gitlab:8704363002",
+            "mongodb:8258279"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.8472668887613066,
+          "ids": [
+            "elastic:8169102",
+            "asana:8282814",
+            "cloudflare:8269100",
+            "grafanalabs:6223410004",
+            "elastic:7447236"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.8472668887613066,
+          "ids": [
+            "elastic:8169102",
+            "asana:8282814",
+            "cloudflare:8269100",
+            "mongodb:8366599",
+            "grafanalabs:6250631004"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q25",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.3741298890932975,
+          "ids": [
+            "cloudflare:8269100",
+            "grafanalabs:6223410004",
+            "stripe:8301379",
+            "cloudflare:8370842",
+            "gitlab:8704363002"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.6469527254158582,
+          "ids": [
+            "grafanalabs:6223410004",
+            "grafanalabs:6229350004",
+            "asana:8338202",
+            "stripe:8301379",
+            "grafanalabs:6250631004"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.6,
+          "ndcg_at_5": 0.6147074884872779,
+          "ids": [
+            "grafanalabs:6223410004",
+            "stripe:8301379",
+            "cloudflare:8269100",
+            "grafanalabs:6229350004",
+            "cloudflare:8370842"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q26",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "gitlab:8775507002",
+            "stripe:8301379",
+            "gitlab:8773028002",
+            "grafanalabs:6229350004",
+            "gitlab:8704363002"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "gitlab:8775507002",
+            "grafanalabs:6250631004",
+            "grafanalabs:6229350004",
+            "grafanalabs:6223410004",
+            "gitlab:8773028002"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "gitlab:8775507002",
+            "grafanalabs:6229350004",
+            "gitlab:8773028002",
+            "grafanalabs:6250631004",
+            "grafanalabs:6223410004"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q27",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "instacart:8281407",
+            "asana:6352958",
+            "duolingo:8888848002",
+            "duolingo:8928712002",
+            "gitlab:8775507002"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "instacart:8281407",
+            "instacart:8240307",
+            "cloudflare:8274790",
+            "twilio:8258587",
+            "mongodb:8346144"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "instacart:8281407",
+            "instacart:8240307",
+            "asana:6352958",
+            "duolingo:8888848002",
+            "stripe:8332683"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q28",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.24207625393180188,
+          "ids": [
+            "stripe:8194287",
+            "twilio:8393933",
+            "asana:6352958",
+            "duolingo:8960882002",
+            "figma:6178851004"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.09364787839833931,
+          "ids": [
+            "cloudflare:8269100",
+            "stripe:8243617",
+            "twilio:8393933",
+            "grafanalabs:6223410004",
+            "stripe:8194287"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.15273311123869335,
+          "ids": [
+            "twilio:8393933",
+            "stripe:8194287",
+            "stripe:8243617",
+            "duolingo:8888848002",
+            "duolingo:8960882002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q29",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.7262287617954056,
+          "ids": [
+            "grafanalabs:6250631004",
+            "gitlab:8773028002",
+            "asana:8282814",
+            "cloudflare:8269100",
+            "cloudflare:8274790"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 0.3631143808977028,
+          "ids": [
+            "grafanalabs:6223410004",
+            "asana:8282814",
+            "grafanalabs:6250631004",
+            "elastic:8169102",
+            "grafanalabs:6229350004"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "ndcg_at_5": 0.819876640193745,
+          "ids": [
+            "grafanalabs:6250631004",
+            "asana:8282814",
+            "cloudflare:8269100",
+            "grafanalabs:6223410004",
+            "cloudflare:8370842"
+          ]
+        }
+      }
+    },
+    {
+      "id": "q30",
+      "modes": {
+        "keyword": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "cloudflare:8245211",
+            "elastic:8169102",
+            "elastic:8407510",
+            "cloudflare:8248635",
+            "cloudflare:8269100"
+          ]
+        },
+        "vector": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "cloudflare:8245211",
+            "mongodb:8258279",
+            "figma:6219995004",
+            "gitlab:8775507002",
+            "twilio:8393933"
+          ]
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "ndcg_at_5": 1.0,
+          "ids": [
+            "cloudflare:8245211",
+            "figma:6219995004",
+            "mongodb:8258279",
+            "elastic:8407510",
+            "elastic:8169102"
+          ]
+        }
+      }
+    }
+  ]
+}
